@@ -5,6 +5,8 @@
 
 ![ERD](https://github.com/elMolda/AssessmentsAPI/blob/master/Modeling/ERD%20Diagram.png)
 
+For better visualization of the diagram go to [ERD Diagram](https://github.com/elMolda/AssessmentsAPI/blob/master/Modeling/ERD%20Diagram.png)
+
 The Users table stores basic users data. Mail is used as primary key in order to let only one email be used by a user and also to associate the assessments a user takes with its corresponding email.
 
 The Assessments table stores assessments data. References the user email corresponding with the assessment from the user table.
@@ -27,6 +29,8 @@ This two last fields can be null since question type is not stored in this table
 ### Class Diagram
 
 ![Class Diagram](https://github.com/elMolda/AssessmentsAPI/blob/master/Modeling/Class%20Diagram.png)
+
+For better visualization go to [Class Diagram](https://github.com/elMolda/AssessmentsAPI/blob/master/Modeling/Class%20Diagram.png)
 
 The app is divided in 4 packages
 1. Controllers
