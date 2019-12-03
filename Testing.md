@@ -23,14 +23,14 @@ If the operation is successfully completed returns the following JSON response, 
 
 If the operation cannot be completed due to nor providing an valid email returns an error message.
 
-3. `/test/<string:assessment_key>/questions` -> This endpoint is for listing all the questions of an assessment. The aim of this endpoint is check that an assessment was successfully created after sending a POST request to /test endpoint.
+3. `/test/<string:assessment_key>/questions` -> This endpoint is for listing all the questions of an assessment. The aim of this endpoint is check that an assessment was successfully created after sending a POST request to `/test` endpoint.
    This endpoint accepts only GET requests and should be send as follows:
    `GET http://localhost:5000/test/ASSESSMENT-KEY/questions`
    
 If successfully the response body is an array named `Assessment Questions` and contains all the question serialized according to its type as shown next in the `/test/<string:assessment_key>/questions/<int:question_n>` with request method GET
 
 4. `/test/<string:assessment_key>/questions/<int:question_n>` -> This endpoint handles the question retrieval and answering. Accepts GET and POST requests.
-To do get a specific question corresponding to an assessment then a GET request must be submitted as follows
+To get a specific question corresponding to an assessment then a GET request must be submitted as follows
 
   `GET http://localhost:5000/test/ASSESSMENT-KEY/questions/QUESTION-NUMBER`
 
