@@ -5,6 +5,10 @@ For installation and set up go to the [read me](https://github.com/elMolda/Asses
 ### API Endpoints
 This endpoints are listed in the order they should be tested. 
 
+To make testing easier `.http` sample test files are in the [AssessmentsAPI/Code/Tests](https://github.com/elMolda/AssessmentsAPI/tree/master/Code/Tests) folder. To use them make sure to change the words in CAPITAL LETTERS by valid parameters as described next.
+
+The API is intended to be tested in a local server. The server is configured in the `localhost:5000` address.
+
 1. `/ping` -> This endpoint is just for testing server running status. Does not provide any functionality. Only accepts GET requests as follows:
       `GET http://localhost:5000/ping`
 2. `/test` -> This endpoint handles the creation of assessments. Only receives POST requests with the following structure:
